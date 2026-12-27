@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Time Fès</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand-mini" id="homeLink">
+      SWEET <span>TIME</span>
+    </a>
+    <span class="menu-toggle">FÈS</span>
+  </header>
+
+  <!-- PAGE D'ACCUEIL -->
+  <section class="landing active" id="landing">
+
+    <div class="landing-photo"></div>
+    <div class="landing-shade"></div>
+
+    <span class="float-decor decor-one">✦</span>
+    <span class="float-decor decor-two">✧</span>
+    <span class="float-decor decor-three">✦</span>
+
+    <div class="landing-content">
+      <p class="eyebrow">CAFÉ • CRÊPES • DESSERTS</p>
+
+      <h1>SWEET <em>TIME</em></h1>
+
+      <p class="intro">
+        Une pause gourmande, un moment unique.
+      </p>
+
+      <button class="primary-btn" id="enterMenu">
+        Découvrir notre menu <span>↗</span>
+      </button>
+
+      <div class="quick-links">
+        <button type="button" data-go="contact">Contact</button>
+        <button type="button" data-go="location">Localisation</button>
+      </div>
+    </div>
+
+    <div class="landing-bottom">
+      SWEET MOMENTS IN FÈS
+    </div>
+
+  </section>
+
+  <!-- PAGE MENU -->
+  <section class="screen" id="menuScreen">
+
+    <button class="back-home" id="backHome">
+      ← Retour à l'accueil
+    </button>
+
+    <div class="section-head">
+      <p class="eyebrow">DÉCOUVREZ</p>
+      <h2>Notre <em>Menu</em></h2>
+      <p>Choisissez votre catégorie préférée.</p>
+    </div>
+
+    <div class="category-grid" id="categoryGrid"></div>
+
+    <button class="back-home" id="backHomeBottom">
+      ← Retour à l'accueil
+    </button>
+
+  </section>
+
+  <!-- PAGE PRODUITS -->
+  <section class="screen products-screen" id="productsScreen">
+
+    <button class="back-home" id="backCategories">
+      ← Retour au menu
+    </button>
+
+    <div class="section-head">
+      <p class="eyebrow">NOTRE SÉLECTION</p>
+      <h2 id="categoryTitle">Nos produits</h2>
+      <p>Choisissez votre gourmandise.</p>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+  </section>
+
+  <!-- PAGE CONTACT / LOCALISATION -->
+  <section class="screen" id="infoScreen">
+
+    <button class="back-home" id="backInfo">
+      ← Retour
+    </button>
+
+    <div class="section-head">
+      <p class="eyebrow">SWEET TIME FÈS</p>
+      <h2 id="infoTitle">Contact</h2>
+    </div>
+
+    <div class="info-card" id="infoContent"></div>
+
+  </section>
+
+  <!-- FENÊTRE COMMANDER -->
+  <div class="order-modal" id="orderModal">
+
+    <div class="order-box">
+
+      <button type="button" class="close-order" id="closeOrder">
+        ×
+      </button>
+
+      <p class="eyebrow">SWEET TIME FÈS</p>
+      <h2>Passer une <em>commande</em></h2>
+
+      <form id="orderForm">
+
+        <label for="customerName">Nom complet</label>
+        <input
+          id="customerName"
+          type="text"
+          placeholder="Votre nom"
+          required
+        >
+
+        <label for="customerPhone">Téléphone</label>
+        <input
+          id="customerPhone"
+          type="tel"
+          placeholder="Votre numéro"
+          required
+        >
+
+        <label for="tableNumber">Numéro de table</label>
+        <input
+          id="tableNumber"
+          type="text"
+          placeholder="Votre table"
+          required
+        >
+
+        <label for="orderProduct">Produit</label>
+        <input id="orderProduct" type="text" readonly>
+
+        <label for="orderPrice">Prix</label>
+        <input id="orderPrice" type="text" readonly>
+
+        <button type="submit" class="primary-btn">
+          Envoyer la commande ↗
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+
+  <footer>
+    <span>© Sweet Time Fès</span>
+    <span>Made with love</span>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
