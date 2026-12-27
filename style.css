@@ -813,4 +813,13 @@ footer a {
   .cart-panel {
     max-width: 100%;
   }
+}button,
+button *,
+a,
+a *,
+svg,
+svg * {
+  color: #451a2e !important;
+  fill: #451a2e !important;
+  stroke: #451a2e !important;
 }
